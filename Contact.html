@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STRYDE — Contact</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="main.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">STRYDE</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon" style="filter: invert(1)"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="contact-hero">
+      <div class="container" style="position: relative; z-index: 1">
+        <div class="row">
+          <div class="col-lg-7">
+            <p class="section-eyebrow">Get In Touch</p>
+            <h1 class="section-title mb-2">
+              We'd Love To
+              <br />
+              <span style="color: var(--gold)">Hear From You.</span>
+            </h1>
+            <p
+              style="
+                color: var(--muted);
+                line-height: 1.8;
+                max-width: 480px;
+                margin-top: 0.5rem;
+              "
+            >
+              Questions about sizing, orders, returns or just want to say hello?
+              Our team typically responds within 24 hours on business days.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: 5rem 0 6rem">
+      <div class="container">
+        <div class="row g-5">
+          <!-- LEFT: FORM -->
+          <div class="col-lg-7">
+            <div class="contact-form">
+              <h4 style="font-size: 1.6rem; margin-bottom: 0.4rem">
+                Send a Message
+              </h4>
+              <p
+                style="
+                  color: var(--muted);
+                  font-size: 0.88rem;
+                  margin-bottom: 2rem;
+                "
+              >
+                Fill in the form below and we'll get back to you shortly.
+              </p>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">First Name *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Arjun"
+                    id="firstName"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Last Name *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Mehta"
+                    id="lastName"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email Address *</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="arjun@email.com"
+                    id="email"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    placeholder="+91 98765 43210"
+                    id="phone"
+                  />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Order ID (if applicable)</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="STR-2025-XXXXX"
+                    id="orderId"
+                  />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Subject *</label>
+                  <select class="form-select" id="subject">
+                    <option value="">Select a subject...</option>
+                    <option>Order Inquiry</option>
+                    <option>Returns & Exchange</option>
+                    <option>Product Question</option>
+                    <option>Size & Fit Help</option>
+                    <option>Wholesale / B2B</option>
+                    <option>Press & Media</option>
+                    <option>Feedback</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message *</label>
+                  <textarea
+                    class="form-control"
+                    rows="5"
+                    placeholder="Tell us how we can help you..."
+                    id="message"
+                  ></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check mb-3">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="newsletter"
+                      style="
+                        background: var(--black);
+                        border-color: var(--border);
+                      "
+                    />
+                    <label
+                      class="form-check-label"
+                      for="newsletter"
+                      style="color: var(--muted); font-size: 0.85rem"
+                    >
+                      Subscribe me to the STRYDE newsletter for offers & new
+                      arrivals
+                    </label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button class="btn-gold" onclick="submitForm()">
+                    Send Message &nbsp;
+                    <i class="bi bi-arrow-right"></i>
+                  </button>
+                  <div class="success-msg" id="successMsg">
+                    <i class="bi bi-check-circle me-2"></i>
+                    Thank you! Your message has been sent. We'll respond within
+                    24 hours.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <!-- MAP -->
+            <div class="map-box">
+              <i class="bi bi-geo-alt-fill"></i>
+              <p>
+                14, Hill Road, Bandra West
+                <br />
+                Mumbai — 400050, India
+              </p>
+              <a href="https://maps.google.com" target="_blank">
+                Open in Google Maps
+                <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <h6>Flagship Store</h6>
+                <p>
+                  14, Hill Road, Bandra West
+                  <br />
+                  Mumbai — 400050, Maharashtra, India
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+              <div>
+                <h6>Phone / WhatsApp</h6>
+                <p>
+                  <a href="tel:+919876543210">+91 98765 43210</a>
+                  <br />
+                  Mon–Sat, 10:00 AM – 7:00 PM IST
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div>
+                <h6>Email Us</h6>
+                <p>
+                  <a href="mailto:hello@stryde.in">hello@stryde.in</a>
+                  — General Enquiries
+                  <br />
+                  <a href="mailto:orders@stryde.in">orders@stryde.in</a>
+                  — Order Support
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon"><i class="bi bi-clock-fill"></i></div>
+              <div>
+                <h6>Store Hours</h6>
+                <p>
+                  Monday – Friday: 10:00 AM – 8:00 PM
+                  <br />
+                  Saturday: 10:00 AM – 7:00 PM
+                  <br />
+                  Sunday: 11:00 AM – 6:00 PM
+                </p>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.5rem">
+              <p
+                style="
+                  font-size: 0.72rem;
+                  letter-spacing: 3px;
+                  text-transform: uppercase;
+                  color: var(--muted);
+                  margin-bottom: 0.75rem;
+                "
+              >
+                Follow Us
+              </p>
+              <div class="social-links">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+                <a href="#"><i class="bi bi-pinterest"></i></a>
+                <a href="#"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5 pt-4">
+          <div class="col-12">
+            <p class="section-eyebrow text-center mb-2">Quick Answers</p>
+            <h2 class="section-title text-center mb-4">
+              Frequently Asked Questions
+            </h2>
+          </div>
+          <div class="col-lg-8 mx-auto">
+            <div class="faq-item" onclick="toggleFaq(this)">
+              <div class="faq-question">
+                <h6>How long does delivery take?</h6>
+                <i class="bi bi-plus-lg"></i>
+              </div>
+              <div class="faq-answer">
+                Standard delivery takes 4–6 business days across India. Express
+                delivery (1–2 days) is available for ₹199. International
+                shipping takes 7–14 business days depending on your location.
+              </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+              <div class="faq-question">
+                <h6>What is your return policy?</h6>
+                <i class="bi bi-plus-lg"></i>
+              </div>
+              <div class="faq-answer">
+                We offer free returns within 30 days of delivery. The shoes must
+                be unworn and in original packaging. Simply contact us and we'll
+                arrange a pickup from your doorstep.
+              </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+              <div class="faq-question">
+                <h6>How do I find my correct size?</h6>
+                <i class="bi bi-plus-lg"></i>
+              </div>
+              <div class="faq-answer">
+                Each product page has a size guide with detailed measurements.
+                If you're between sizes, we recommend sizing up for running
+                shoes and staying true to size for formal styles. You can also
+                WhatsApp us for personalised size advice.
+              </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+              <div class="faq-question">
+                <h6>Do you offer Cash on Delivery?</h6>
+                <i class="bi bi-plus-lg"></i>
+              </div>
+              <div class="faq-answer">
+                Yes! COD is available on all orders up to ₹10,000 within India.
+                For orders above that amount, we accept all major credit/debit
+                cards, UPI, and net banking.
+              </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+              <div class="faq-question">
+                <h6>Can I get my shoes repaired or resoled?</h6>
+                <i class="bi bi-plus-lg"></i>
+              </div>
+              <div class="faq-answer">
+                Absolutely. All leather STRYDE styles come with a lifetime
+                repair guarantee. Bring them to our Bandra store or ship them to
+                us and our master cobblers will restore them to their former
+                glory.
+              </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+              <div class="faq-question">
+                <h6>Do you ship internationally?</h6>
+                <i class="bi bi-plus-lg"></i>
+              </div>
+              <div class="faq-answer">
+                Yes, we ship to 18+ countries including the UAE, UK, USA,
+                Singapore, Australia, and Canada. International shipping rates
+                and delivery times are shown at checkout based on your location.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      style="
+        background: var(--dark);
+        border-top: 1px solid var(--border);
+        padding: 3rem 0 2rem;
+      "
+    >
+      <div class="container">
+        <div class="row g-4 mb-4">
+          <div class="col-lg-4">
+            <div
+              style="
+                font-family: &quot;Playfair Display&quot;, serif;
+                font-size: 1.5rem;
+                color: var(--gold);
+                letter-spacing: 4px;
+                margin-bottom: 0.75rem;
+              "
+            >
+              STRYDE
+            </div>
+            <p
+              style="
+                color: var(--muted);
+                font-size: 0.88rem;
+                line-height: 1.8;
+                max-width: 260px;
+              "
+            >
+              Handcrafted footwear from Mumbai. Walk with confidence, wear with
+              pride.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6
+              style="
+                font-family: &quot;DM Sans&quot;, sans-serif;
+                font-size: 0.7rem;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: 1rem;
+              "
+            >
+              Shop
+            </h6>
+            <a
+              href="shop.html"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              Running
+            </a>
+            <a
+              href="shop.html"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              Formal
+            </a>
+            <a
+              href="shop.html"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              Casual
+            </a>
+            <a
+              href="shop.html"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                font-size: 0.88rem;
+              "
+            >
+              Outdoor
+            </a>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6
+              style="
+                font-family: &quot;DM Sans&quot;, sans-serif;
+                font-size: 0.7rem;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: 1rem;
+              "
+            >
+              Help
+            </h6>
+            <a
+              href="contact.html"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              Contact Us
+            </a>
+            <a
+              href="#"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              Size Guide
+            </a>
+            <a
+              href="#"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              Returns
+            </a>
+            <a
+              href="#"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                font-size: 0.88rem;
+              "
+            >
+              Track Order
+            </a>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6
+              style="
+                font-family: &quot;DM Sans&quot;, sans-serif;
+                font-size: 0.7rem;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: 1rem;
+              "
+            >
+              Company
+            </h6>
+            <a
+              href="about.html"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              About Us
+            </a>
+            <a
+              href="#"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                margin-bottom: 0.4rem;
+                font-size: 0.88rem;
+              "
+            >
+              Careers
+            </a>
+            <a
+              href="#"
+              style="
+                color: #888;
+                text-decoration: none;
+                display: block;
+                font-size: 0.88rem;
+              "
+            >
+              Sustainability
+            </a>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6
+              style="
+                font-family: &quot;DM Sans&quot;, sans-serif;
+                font-size: 0.7rem;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: 1rem;
+              "
+            >
+              Follow
+            </h6>
+            <div class="social-links">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-facebook"></i></a>
+            </div>
+            <div class="social-links mt-2">
+              <a href="#"><i class="bi bi-twitter-x"></i></a>
+              <a href="#"><i class="bi bi-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+        <div
+          style="
+            border-top: 1px solid var(--border);
+            padding-top: 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            color: var(--muted);
+            font-size: 0.8rem;
+          "
+        >
+          <span>© 2025 STRYDE Footwear. All rights reserved.</span>
+          <span>Privacy Policy · Terms of Use · Cookie Policy</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function submitForm() {
+        const first = document.getElementById("firstName").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value;
+        const message = document.getElementById("message").value.trim();
+
+        if (!first || !email || !subject || !message) {
+          alert("Please fill in all required fields marked with *");
+          return;
+        }
+        document.getElementById("successMsg").style.display = "block";
+        document.getElementById("firstName").value = "";
+        document.getElementById("lastName").value = "";
+        document.getElementById("email").value = "";
+        document.getElementById("phone").value = "";
+        document.getElementById("orderId").value = "";
+        document.getElementById("subject").value = "";
+        document.getElementById("message").value = "";
+      }
+
+      function toggleFaq(item) {
+        const isOpen = item.classList.contains("open");
+        document
+          .querySelectorAll(".faq-item")
+          .forEach((f) => f.classList.remove("open"));
+        if (!isOpen) item.classList.add("open");
+      }
+    </script>
+  </body>
+</html>

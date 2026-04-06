@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STRYDE — Product Detail</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="main.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">STRYDE</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon" style="filter: invert(1)"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="product.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section style="padding: 4rem 0 6rem">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <div class="detail-img-main">
+              <img src="images/shoes.jpg" alt="Phantom Elite" />
+            </div>
+            <div class="detail-thumbs">
+              <div
+                class="detail-thumb active"
+                onclick="changeImg(this, 'images/shoes.jpg')"
+              >
+                <img src="images/shoes.jpg" alt="T1" />
+              </div>
+              <div
+                class="detail-thumb"
+                onclick="changeImg(this, 'images/shoes2.jpg')"
+              >
+                <img src="images/shoes2.jpg" alt="T2" />
+              </div>
+              <div
+                class="detail-thumb"
+                onclick="changeImg(this, 'images/shoes3.jpg')"
+              >
+                <img src="images/shoes3.jpg" alt="T3" />
+              </div>
+              <div
+                class="detail-thumb"
+                onclick="changeImg(this, 'images/shoes4.jpg')"
+              >
+                <img src="images/shoes4.jpg" alt="T4" />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <p
+              style="
+                font-size: 0.7rem;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                color: var(--gold);
+              "
+            >
+              Running / Performance
+            </p>
+            <h1 style="font-size: 2.8rem; margin-bottom: 0.5rem">
+              Phantom Elite
+            </h1>
+
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="rating-stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+              </div>
+              <span style="font-size: 0.85rem; color: var(--muted)">
+                4.5 (128 reviews)
+              </span>
+            </div>
+
+            <div class="mb-4">
+              <span
+                style="
+                  font-size: 2rem;
+                  color: var(--gold);
+                  font-family: &quot;Playfair Display&quot;, serif;
+                  font-weight: 700;
+                "
+              >
+                ₹8,499
+              </span>
+              <span
+                style="
+                  font-size: 1rem;
+                  color: var(--muted);
+                  text-decoration: line-through;
+                  margin-left: 0.75rem;
+                "
+              >
+                ₹11,999
+              </span>
+              <span
+                style="
+                  background: #c0392b;
+                  color: #fff;
+                  font-size: 0.7rem;
+                  padding: 0.25rem 0.6rem;
+                  margin-left: 0.5rem;
+                  font-weight: 700;
+                "
+              >
+                29% OFF
+              </span>
+            </div>
+
+            <p
+              style="color: var(--muted); line-height: 1.8; margin-bottom: 2rem"
+            >
+              Engineered for the relentless athlete. The Phantom Elite features
+              a reactive foam midsole, breathable mesh upper, and a carbon-fiber
+              plate for explosive push-off. Lightweight. Unstoppable.
+            </p>
+
+            <div class="mb-3">
+              <p
+                style="
+                  font-size: 0.75rem;
+                  letter-spacing: 2px;
+                  text-transform: uppercase;
+                  color: var(--muted);
+                  margin-bottom: 0.75rem;
+                "
+              >
+                Color:
+                <span style="color: var(--white)" id="colorLabel">
+                  Midnight Black
+                </span>
+              </p>
+              <div class="d-flex gap-2">
+                <div
+                  class="color-dot active"
+                  style="background: #1a1a1a"
+                  onclick="selectColor(this, 'Midnight Black')"
+                  title="Midnight Black"
+                ></div>
+                <div
+                  class="color-dot"
+                  style="background: #c9a84c"
+                  onclick="selectColor(this, 'Gold Rush')"
+                  title="Gold Rush"
+                ></div>
+                <div
+                  class="color-dot"
+                  style="background: #8b0000"
+                  onclick="selectColor(this, 'Crimson')"
+                  title="Crimson"
+                ></div>
+                <div
+                  class="color-dot"
+                  style="background: #1a3a5c"
+                  onclick="selectColor(this, 'Navy Blue')"
+                  title="Navy Blue"
+                ></div>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div
+                class="d-flex justify-content-between align-items-center mb-2"
+              >
+                <p
+                  style="
+                    font-size: 0.75rem;
+                    letter-spacing: 2px;
+                    text-transform: uppercase;
+                    color: var(--muted);
+                    margin: 0;
+                  "
+                >
+                  Size (UK)
+                </p>
+                <a
+                  href="#"
+                  style="
+                    font-size: 0.75rem;
+                    color: var(--gold);
+                    text-decoration: none;
+                  "
+                >
+                  Size Guide
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button class="size-btn" onclick="selectSize(this)">6</button>
+                <button class="size-btn" onclick="selectSize(this)">7</button>
+                <button class="size-btn selected" onclick="selectSize(this)">
+                  8
+                </button>
+                <button class="size-btn" onclick="selectSize(this)">9</button>
+                <button class="size-btn" onclick="selectSize(this)">10</button>
+                <button class="size-btn" onclick="selectSize(this)">11</button>
+                <button class="size-btn" disabled>12</button>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-4">
+              <button class="btn-gold flex-grow-1">
+                <i class="bi bi-bag-plus me-2"></i>
+                Add to Cart
+              </button>
+              <button class="btn-outline-gold px-3">
+                <i class="bi bi-heart"></i>
+              </button>
+              <button class="btn-outline-gold px-3">
+                <i class="bi bi-share"></i>
+              </button>
+            </div>
+
+            <div class="row g-2 mb-4">
+              <div class="col-6">
+                <div class="perk-card">
+                  <i class="bi bi-truck text-warning me-2"></i>
+                  Free Delivery above ₹2999
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="perk-card">
+                  <i class="bi bi-arrow-return-left text-warning me-2"></i>
+                  30-Day Easy Returns
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="perk-card">
+                  <i class="bi bi-shield-check text-warning me-2"></i>
+                  1 Year Warranty
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="perk-card">
+                  <i class="bi bi-patch-check text-warning me-2"></i>
+                  100% Authentic
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-5" style="margin-top: 5rem">
+          <p class="section-eyebrow">You May Also Like</p>
+          <h2 class="section-title mb-4">Related Products</h2>
+          <div class="row g-4">
+            <div class="col-6 col-md-3">
+              <div class="product-card">
+                <div class="product-card-img">
+                  <img src="images/shoes2.jpg" alt="Oxford Noir" />
+                </div>
+                <div class="product-card-body">
+                  <div class="cat">Formal</div>
+                  <h5>Oxford Noir</h5>
+                  <span class="price">₹12,999</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="product-card">
+                <div class="product-card-img">
+                  <img src="images/shoes4.jpg" alt="Trail Blazer" />
+                </div>
+                <div class="product-card-body">
+                  <div class="cat">Outdoor</div>
+                  <h5>Trail Blazer</h5>
+                  <span class="price">₹9,999</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="product-card">
+                <div class="product-card-img">
+                  <img src="images/shoes6.jpg" alt="Swift Pro" />
+                </div>
+                <div class="product-card-body">
+                  <div class="cat">Running</div>
+                  <h5>Swift Pro</h5>
+                  <span class="price">₹7,199</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="product-card">
+                <div class="product-card-img">
+                  <img src="images/shoes3.jpg" alt="Canvas Soul" />
+                </div>
+                <div class="product-card-body">
+                  <div class="cat">Casual</div>
+                  <h5>Canvas Soul</h5>
+                  <span class="price">₹4,999</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      style="
+        background: var(--dark);
+        border-top: 1px solid var(--border);
+        padding: 2rem 0;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+      "
+    >
+      © 2025 STRYDE Footwear. All rights reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function changeImg(thumb, src) {
+        document
+          .querySelectorAll(".detail-thumb")
+          .forEach((t) => t.classList.remove("active"));
+        thumb.classList.add("active");
+        document.getElementById("mainProductImg").src = src;
+      }
+
+      function selectSize(btn) {
+        document
+          .querySelectorAll(".size-btn")
+          .forEach((b) => b.classList.remove("selected"));
+        btn.classList.add("selected");
+      }
+
+      function selectColor(dot, name) {
+        document
+          .querySelectorAll(".color-dot")
+          .forEach((d) => d.classList.remove("active"));
+        dot.classList.add("active");
+        document.getElementById("colorLabel").textContent = name;
+      }
+
+      function switchTab(e, tab) {
+        e.preventDefault();
+        document
+          .querySelectorAll(".product-tabs .nav-link")
+          .forEach((l) => l.classList.remove("active"));
+        e.target.classList.add("active");
+        document.getElementById("tab-" + tab).style.display = "block";
+      }
+    </script>
+  </body>
+</html>
